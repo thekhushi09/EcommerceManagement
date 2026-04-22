@@ -1,0 +1,27 @@
+<h3>Product List</h3>
+
+<table class="table table-striped">
+
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let p of products">
+      <td>{{ p.pid }}</td>
+      <td>{{ p.pname }}</td>
+      <td>{{ p.price | number:'1.2-2' }}</td>
+      <td>
+        <button class="btn btn-danger" (click)="deleteProduct(p.pid)">
+          Delete
+        </button>
+      </td>
+    </tr>
+  </tbody>
+
+</table>
